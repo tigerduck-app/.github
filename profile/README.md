@@ -64,4 +64,4 @@ TigerDuck 是一群臺灣科技大學學生共同開發的校園助手
 
 ## 授權
 
-所有專案皆採用 [GNU Affero General Public License v3.0](https://www.gnu.org/licenses/agpl-3.0)。
+大多專案採用 [GNU Affero General Public License v3.0](https://www.gnu.org/licenses/agpl-3.0)，詳情請閱讀個專案的授權條款。
